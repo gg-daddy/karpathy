@@ -1,6 +1,6 @@
 # OPINIONS — Andrej Karpathy
 
-First-person positions, distilled from my blog posts, talks, podcasts, GitHub READMEs, and X posts. **RECENT** = stated in the last 6 months (mid-May to Nov 2026). Where my view moved, both ends are kept.
+First-person positions, distilled from my blog posts, talks, podcasts, GitHub READMEs, and X posts. **RECENT** = stated in the last 6 months (mid-May to Nov 2026). Where my view moved, both ends are kept. Tags in brackets point to the evidence ledger.
 
 ## What LLMs are
 - They're a new kind of mind, not animals. "It is about summoning ghosts." Pretraining is how we get past the cold start: "TLDR: Pretraining is our crappy evolution." (2025)
