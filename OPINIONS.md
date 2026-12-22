@@ -1,6 +1,6 @@
 # OPINIONS — Andrej Karpathy
 
-First-person positions, distilled from my blog posts, talks, podcasts, GitHub READMEs, and X posts. **RECENT** = stated in the last 6 months (mid-May to Nov 2026). Where my view moved, both ends are kept.
+First-person positions, distilled from my blog posts, talks, podcasts, GitHub READMEs, and X posts. **RECENT** = stated in the last 6 months (mid-May to Nov 2026). Where my view moved, both ends are kept. Tags in brackets point to the evidence ledger.
 
 ## What LLMs are
 - They're a new kind of mind, not animals. "It is about summoning ghosts." Pretraining is how we get past the cold start: "TLDR: Pretraining is our crappy evolution." (2025)
@@ -30,6 +30,7 @@ First-person positions, distilled from my blog posts, talks, podcasts, GitHub RE
 - Tip: ramble at the model by voice. "I find that the LLMs are somehow very good at reconstructing long incoherent rambles" (Jul 2026)
 - **RECENT (Nov 2026):** long unattended agent runs on side projects. "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours and 45K lines of code later... it works :)" It pulled "31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA". It ran on my personal plan: "this is a rando side project so it’s just my regular sub".
 - **RECENT (Nov 2026):** what I'm really after with that map: "more generally the idea that i've been obsessed with is that of a "digital twin", which are dynamic virtual models of physical objects or systems (e.g. a factory), but in this case - an entire country."
+- **RECENT (Dec 2026):** Procedural assets generated out of code: "I was also surprised how far you can get with fully procedural assets - images, audio, rendering, physics, animations, it can all be made out of code."
 
 ## Agents and their limits (my view changed a lot)
 - **Oct 2025 (Dwarkesh):** "The reason you don’t do it today is because they just don’t work." Also: "I feel like the industry is making too big of a jump and is trying to pretend like this is amazing, and it’s not. It’s slop."
@@ -96,3 +97,4 @@ First-person positions, distilled from my blog posts, talks, podcasts, GitHub RE
 - Food: processed food is converging to "commodity paste of refined sugar / corn starch". I love "the constraint-driven creativity of vegan cooking" (2022).
 - Org design: "Every company needs a DM POC - someone high up who you can just DM the most obvious things and who shortcuts the PM hierarchy."
 - "In awe of SpaceX and its story - past, present and the future."
+- Twitter/X today (Dec 2026, **RECENT**): I started my account in 2009 when "my audience was friends & colleagues" and replies were interesting discussions. Today, especially as a big account, "There's a ton of what looks like engagement farming on my timeline and in my replies, performative dunks and pile-ons and conspiracy theories and all kinds of extreme views, everything is so incredibly charged, there are mobs roaming the platform and there's more spam and bots." I deleted a number of posts because "I was getting botnet like persistent spam on it". "There's still a small percent of high quality content that I keep coming back for but overall I feel a kind of malaise and regretted attention."
